@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A curated collection of moments, places, and quiet wonders from around the world."
+    />
+    <meta name="theme-color" content="#183c32" />
+    <title>Pixel Gallery — A world, in focus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Style.css" />
+    <script src="Script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Pixel Gallery home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M5 8.5A3.5 3.5 0 0 1 8.5 5h15A3.5 3.5 0 0 1 27 8.5v15a3.5 3.5 0 0 1-3.5 3.5h-15A3.5 3.5 0 0 1 5 23.5v-15Z" stroke="currentColor" stroke-width="1.7" />
+            <circle cx="11" cy="11" r="2" fill="currentColor" />
+            <path d="m7.5 23 7-7 4.2 4.2 3.1-3.1 3.7 3.7" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+          </svg>
+        </span>
+        <span>Pixel <span class="brand-light">Gallery</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="#gallery">Explore</a>
+        <a class="nav-link" href="#about">Our story</a>
+        <a class="nav-cta" href="mailto:hello@pixelgallery.example">
+          Get in touch <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A collection for the curious</p>
+          <h1 id="hero-title">See the World<br />Through a <em>New Lens.</em></h1>
+          <p class="hero-description">
+            A little more wonder in the everyday. Explore a curated collection of places,
+            people, and moments worth looking twice at.
+          </p>
+          <a class="hero-link" href="#gallery">
+            Discover the collection
+            <span class="circle-arrow" aria-hidden="true">↓</span>
+          </a>
+          <div class="hero-note">
+            <span class="note-rule"></span>
+            <span>Collected slowly. Seen differently.</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"
+            alt="A still alpine lake reflecting a mountain range at sunrise"
+            fetchpriority="high"
+          />
+          <div class="hero-image-shade"></div>
+          <div class="image-index"><span>01</span> / 04</div>
+          <div class="hero-image-caption">
+            <span class="caption-kicker">Somewhere in the Dolomites</span>
+            <span class="caption-title">The quiet between peaks</span>
+          </div>
+          <div class="hero-stamp" aria-hidden="true">
+            <span>FIND YOUR</span>
+            <span>WILD</span>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14m0-14.14L4.93 19.07" stroke="currentColor" stroke-width="1" /></svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-eyebrow"><span class="eyebrow-line"></span> The collection</p>
+            <h2 id="gallery-title">A world in <em>little frames.</em></h2>
+          </div>
+          <p class="section-intro">
+            From faraway horizons to the details we almost miss — each frame has a story.
+          </p>
+        </div>
+
+        <div class="gallery-toolbar">
+          <div class="filter-list" role="group" aria-label="Filter photos by category">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span>12</span></button>
+            <button class="filter-button" type="button" data-filter="nature" aria-pressed="false">Nature</button>
+            <button class="filter-button" type="button" data-filter="travel" aria-pressed="false">Travel</button>
+            <button class="filter-button" type="button" data-filter="architecture" aria-pressed="false">Architecture</button>
+          </div>
+          <p class="gallery-count" aria-live="polite"><span id="visible-count">12</span> photographs</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <button class="gallery-card card-tall" type="button" data-category="nature" data-title="Where the earth exhales" data-location="Iceland · 64°08′ N">
+            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Golden evening light falling over a wild forest and its deer" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Nature</span><span class="card-caption">Where the earth exhales</span><span class="card-location">Iceland · 64°08′ N</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card" type="button" data-category="travel" data-title="A slower kind of morning" data-location="Amalfi Coast, Italy">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Colorful seaside village tucked into the cliffs above turquoise water" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Travel</span><span class="card-caption">A slower kind of morning</span><span class="card-location">Amalfi Coast, Italy</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card card-tall" type="button" data-category="architecture" data-title="Lines in the light" data-location="Copenhagen, Denmark">
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Sculptural contemporary architecture against a pale blue sky" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Architecture</span><span class="card-caption">Lines in the light</span><span class="card-location">Copenhagen, Denmark</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card" type="button" data-category="nature" data-title="A little closer to the clouds" data-location="Dolomites, Italy">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Rugged mountain peaks rising into the clouds" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Nature</span><span class="card-caption">A little closer to the clouds</span><span class="card-location">Dolomites, Italy</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card" type="button" data-category="travel" data-title="The long way around" data-location="Marrakech, Morocco">
+            <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Warm-toned street scene in a Moroccan medina" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Travel</span><span class="card-caption">The long way around</span><span class="card-location">Marrakech, Morocco</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card card-tall" type="button" data-category="nature" data-title="The shape of stillness" data-location="Banff, Canada">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="A mountain lake and forest reflected in perfectly still water" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Nature</span><span class="card-caption">The shape of stillness</span><span class="card-location">Banff, Canada</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card" type="button" data-category="architecture" data-title="A study in soft geometry" data-location="Lisbon, Portugal">
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=900&amp;q=85&amp;sat=-35" alt="Geometric facade of a modern building in soft afternoon light" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Architecture</span><span class="card-caption">A study in soft geometry</span><span class="card-location">Lisbon, Portugal</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card card-tall" type="button" data-category="travel" data-title="Somewhere beyond the map" data-location="Kyoto, Japan">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Traditional wooden Kyoto street framed by trees" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Travel</span><span class="card-caption">Somewhere beyond the map</span><span class="card-location">Kyoto, Japan</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card" type="button" data-category="nature" data-title="The wild, unhurried" data-location="Patagonia, Chile">
+            <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Snow-capped peaks reflected in a quiet mountain lake" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Nature</span><span class="card-caption">The wild, unhurried</span><span class="card-location">Patagonia, Chile</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card card-tall" type="button" data-category="architecture" data-title="Room for the sky" data-location="Barcelona, Spain">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Minimalist white architectural facade with graceful curved lines" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Architecture</span><span class="card-caption">Room for the sky</span><span class="card-location">Barcelona, Spain</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card" type="button" data-category="travel" data-title="Postcards from the coast" data-location="Santorini, Greece">
+            <img src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Whitewashed island village overlooking the blue Aegean Sea" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Travel</span><span class="card-caption">Postcards from the coast</span><span class="card-location">Santorini, Greece</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+          <button class="gallery-card card-tall" type="button" data-category="nature" data-title="A thousand shades of green" data-location="Madeira, Portugal">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Sunlight filtering through a lush green forest" loading="lazy" decoding="async" />
+            <span class="card-overlay"><span class="card-category">Nature</span><span class="card-caption">A thousand shades of green</span><span class="card-location">Madeira, Portugal</span></span>
+            <span class="card-open" aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No photographs in this collection just yet.</p>
+      </section>
+
+      <section class="about-strip" id="about">
+        <div class="about-mark" aria-hidden="true">P.</div>
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A note from behind the lens</p>
+          <p>“The best photographs don’t just show you a place. They bring you back to how it <em>felt.</em>”</p>
+        </div>
+        <a class="about-link" href="#gallery" aria-label="Back to the photo collection">Back to the collection <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="Pixel Gallery home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M5 8.5A3.5 3.5 0 0 1 8.5 5h15A3.5 3.5 0 0 1 27 8.5v15a3.5 3.5 0 0 1-3.5 3.5h-15A3.5 3.5 0 0 1 5 23.5v-15Z" stroke="currentColor" stroke-width="1.7" /><circle cx="11" cy="11" r="2" fill="currentColor" /><path d="m7.5 23 7-7 4.2 4.2 3.1-3.1 3.7 3.7" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" /></svg>
+        </span>
+        <span>Pixel <span class="brand-light">Gallery</span></span>
+      </a>
+      <p>Made for the love of looking closer.</p>
+      <span class="footer-copyright">© <span id="current-year"></span> Pixel Gallery</span>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+      <button class="lightbox-close" type="button" aria-label="Close photo viewer"><span aria-hidden="true">×</span></button>
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous photo"><span aria-hidden="true">←</span></button>
+      <figure class="lightbox-figure">
+        <img class="lightbox-image" src="" alt="" />
+        <figcaption class="lightbox-caption">
+          <span class="lightbox-title"></span>
+          <span class="lightbox-location"></span>
+          <span class="lightbox-counter"></span>
+        </figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Next photo"><span aria-hidden="true">→</span></button>
+    </div>
+  </body>
+</html>
